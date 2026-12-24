@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gelato Vinto — Mahla Hospitality</title>
+    <meta name="description" content="Gelato Vinto, promoted by Mr. Vijay Arora and backed by leading Delhi-based entrepreneur Mr. Arjun Sharma, is one of India&#039;s pioneering premium Italian gelato brands. Incorporated in May 2005 as Shivram Foods Private Limited, the company manufactures and retails frozen desserts with 100% vegetarian, low-fat recipes across 15+ owned and franchisee outlets nationwide.">
+    <meta name="keywords" content="Mahla Hospitality, Food Court, QSR, Zirakpur, Punjab">
+    <meta property="og:title" content="Gelato Vinto — Mahla Hospitality">
+    <meta property="og:description" content="Gelato Vinto, promoted by Mr. Vijay Arora and backed by leading Delhi-based entrepreneur Mr. Arjun Sharma, is one of India&#039;s pioneering premium Italian gelato brands. Incorporated in May 2005 as Shivram Foods Private Limited, the company manufactures and retails frozen desserts with 100% vegetarian, low-fat recipes across 15+ owned and franchisee outlets nationwide.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Production Tailwind CSS (pre-compiled, no runtime JS) -->
+    <link rel="stylesheet" href="../assets/css/tailwind.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="../assets/css/premium.css">
+</head>
+<body class="font-body text-navy-900 bg-cream antialiased overflow-x-hidden">
+
+<!-- ====== PRELOADER ====== -->
+<div id="preloader" class="fixed inset-0 z-[9999] flex items-center justify-center" style="background: linear-gradient(135deg, #0A1628 0%, #1B2A4A 40%, #C41E3A 100%);">
+    <div class="text-center preloader-content">
+        <div class="relative w-28 h-28 mx-auto mb-6">
+            <div class="absolute inset-0 border-[3px] border-gold/20 rounded-full"></div>
+            <div class="absolute inset-0 border-[3px] border-transparent border-t-gold rounded-full animate-spin"></div>
+            <div class="absolute inset-2 border-[3px] border-transparent border-b-primary-400 rounded-full animate-spin" style="animation-direction: reverse; animation-duration: 1.5s;"></div>
+            <div class="absolute inset-0 flex items-center justify-center">
+                <span class="text-white font-heading font-bold text-3xl">M</span>
+            </div>
+        </div>
+        <h3 class="font-heading text-2xl font-bold text-white tracking-wide">Mahla <span class="text-gold">Hospitality</span></h3>
+        <div class="mt-3 w-48 h-1 mx-auto bg-white/10 rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-gold via-primary to-gold rounded-full animate-shimmer" style="background-size: 200% 100%; width: 100%;"></div>
+        </div>
+        <p class="text-white/40 text-xs font-accent mt-3 tracking-[4px] uppercase">Loading Experience</p>
+    </div>
+</div>
+
+<!-- ====== NAVIGATION ====== -->
+<nav id="mainNav" class="fixed top-0 left-0 right-0 z-[1000] transition-all duration-500 py-4 lg:py-5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between">
+            <a href="../index.html" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-primary via-primary-600 to-gold flex items-center justify-center shadow-lg shadow-primary/30 group-hover:shadow-primary/50 transition-all duration-300 group-hover:scale-110">
+                    <span class="text-white font-heading font-bold text-xl">M</span>
+                </div>
+                <div class="nav-brand-text">
+                    <span class="font-heading text-xl font-bold leading-none">Mahla</span>
+                    <span class="font-accent text-[10px] tracking-[3px] uppercase block text-gold-600 leading-none mt-0.5">Hospitality</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden lg:flex items-center gap-1">
+                                                <a href="../index.html" class="nav-link relative px-4 py-2 font-accent text-[13px] font-semibold tracking-wide uppercase transition-all duration-300 ">
+                    Home                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-primary to-gold transition-all duration-300 "></span>
+                </a>
+                                                                <a href="../about.html" class="nav-link relative px-4 py-2 font-accent text-[13px] font-semibold tracking-wide uppercase transition-all duration-300 ">
+                    About                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-primary to-gold transition-all duration-300 "></span>
+                </a>
+                                                                <div class="relative group">
+                    <a href="../brands.html" class="nav-link relative px-4 py-2 font-accent text-[13px] font-semibold tracking-wide uppercase transition-all duration-300 flex items-center gap-1.5 text-primary">
+                        Our Brands <i class="fas fa-chevron-down text-[8px] transition-transform duration-300 group-hover:rotate-180"></i>
+                        <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-primary to-gold transition-all duration-300 group-hover:w-3/4 !w-3/4"></span>
+                    </a>
+                    <div class="brand-dropdown absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 translate-y-2 group-hover:translate-y-0">
+                        <div class="bg-white rounded-2xl shadow-2xl shadow-black/10 border border-gray-100/50 p-3 min-w-[520px]">
+                            <div class="px-3 pt-2 pb-3 border-b border-gray-100 mb-2">
+                                <span class="font-accent text-[10px] tracking-[3px] uppercase text-gray-400 font-semibold">Our 15+ Brands</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-x-2 max-h-[420px] overflow-y-auto pr-1 custom-scrollbar">
+                                                        <a href="../brand/gelato-vinto.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/gelatovinto_logo_250x@2x.avif" alt="Gelato Vinto Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Gelato Vinto</span>
+                            </a>
+                                                        <a href="../brand/moti-mahal.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/moti-logo-resized.png" alt="Moti Mahal Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Moti Mahal</span>
+                            </a>
+                                                        <a href="../brand/old-delhi.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/old-delhi.png" alt="Old Delhi Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Old Delhi</span>
+                            </a>
+                                                        <a href="../brand/saanwara.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/saanwara.jpg" alt="Saanwara Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Saanwara</span>
+                            </a>
+                                                        <a href="../brand/chicago-pizza.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/chicago-pizza.png" alt="Chicago Pizza Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Chicago Pizza</span>
+                            </a>
+                                                        <a href="../brand/fat-tiger.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/fat-tiger.png" alt="Fat Tiger Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Fat Tiger</span>
+                            </a>
+                                                        <a href="../brand/dimsum-box.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/dimsum-box.png" alt="Dimsum Box Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Dimsum Box</span>
+                            </a>
+                                                        <a href="../brand/advik-kerala-express.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/advik.jpg" alt="Advik Kerala Express Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Advik Kerala Express</span>
+                            </a>
+                                                        <a href="../brand/adhira-appa.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/adhira_appa.avif" alt="Adhira & Appa Coffee Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Adhira & Appa Coffee</span>
+                            </a>
+                                                        <a href="../brand/tandoori-hut.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/tandori-hut.jpg" alt="Tandoori Hut Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Tandoori Hut</span>
+                            </a>
+                                                        <a href="../brand/city-veda-pav-chai.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/city_vada_pav.jpg" alt="City Veda Pav & Chai Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">City Veda Pav & Chai</span>
+                            </a>
+                                                        <a href="../brand/sub-91-india.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/sub91.png" alt="Sub 91 India Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Sub 91 India</span>
+                            </a>
+                                                        <a href="../brand/juice-guys.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/juice-guys.png" alt="Juice Guys Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Juice Guys</span>
+                            </a>
+                                                        <a href="../brand/indo-kulfi.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/indokulfi.jpg" alt="Indo Kulfi Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Indo Kulfi</span>
+                            </a>
+                                                        <a href="../brand/belgian-xpress-waffle.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-gray-50 transition-all duration-200 group/item">
+                                <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50 p-0.5">
+                                    <img src="../assets/images/brands/the belgian_Waffle.webp" alt="Belgian Xpress Waffle Logo" width="24" height="24" loading="lazy" style="width: 100%; height: 100%; object-fit: contain;">
+                                </div>
+                                <span class="font-accent text-xs font-medium text-navy group-hover/item:text-primary transition-colors truncate">Belgian Xpress Waffle</span>
+                            </a>
+                                                        </div>
+                            <div class="mt-2 pt-2 border-t border-gray-100">
+                                <a href="../brands.html" class="flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-primary/5 text-primary font-accent text-xs font-semibold hover:bg-primary hover:text-white transition-all duration-200">View All Brands <i class="fas fa-arrow-right text-[9px]"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                                                <a href="../team.html" class="nav-link relative px-4 py-2 font-accent text-[13px] font-semibold tracking-wide uppercase transition-all duration-300 ">
+                    Leadership                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-primary to-gold transition-all duration-300 "></span>
+                </a>
+                                                                <a href="../articles.html" class="nav-link relative px-4 py-2 font-accent text-[13px] font-semibold tracking-wide uppercase transition-all duration-300 ">
+                    Blog                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-primary to-gold transition-all duration-300 "></span>
+                </a>
+                                                                <a href="../contact.html" class="nav-link relative px-4 py-2 font-accent text-[13px] font-semibold tracking-wide uppercase transition-all duration-300 ">
+                    Contact                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-gradient-to-r from-primary to-gold transition-all duration-300 "></span>
+                </a>
+                                                <a href="../contact.html" class="ml-4 px-6 py-2.5 bg-gradient-to-r from-primary via-primary-600 to-primary-700 text-white font-accent text-[13px] font-semibold tracking-wide rounded-full hover:shadow-lg hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2 relative overflow-hidden group">
+                    <span class="relative z-10 flex items-center gap-2"><i class="fas fa-phone-alt text-xs"></i> Get in Touch</span>
+                    <div class="absolute inset-0 bg-gradient-to-r from-gold to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="mobileToggle" class="lg:hidden relative w-10 h-10 flex items-center justify-center rounded-lg bg-white/10 backdrop-blur-sm border border-white/20" aria-label="Toggle Mobile Menu">
+                <div class="hamburger-lines flex flex-col gap-1.5 w-5">
+                    <span class="h-0.5 w-full rounded-full transition-all duration-300 origin-center"></span>
+                    <span class="h-0.5 w-full rounded-full transition-all duration-300"></span>
+                    <span class="h-0.5 w-3/4 rounded-full transition-all duration-300 origin-center ml-auto"></span>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden absolute top-full left-0 right-0 max-h-0 overflow-hidden transition-all duration-500" style="background: rgba(255,255,255,0.99); backdrop-filter: blur(20px); box-shadow: 0 20px 60px rgba(0,0,0,0.1);">
+        <div class="max-w-7xl mx-auto px-5 py-5 space-y-1 border-t border-gray-100">
+                                    <a href="../index.html" class="block px-3 py-3 rounded-xl font-accent text-sm font-bold tracking-wide text-navy hover:bg-primary/5 hover:text-primary transition-all duration-200">Home</a>
+                                                <a href="../about.html" class="block px-3 py-3 rounded-xl font-accent text-sm font-bold tracking-wide text-navy hover:bg-primary/5 hover:text-primary transition-all duration-200">About</a>
+                                                <div class="px-3 py-3">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="font-accent text-sm font-bold tracking-wide text-navy">Our Brands</span>
+                    <span class="font-accent text-[10px] text-gray-400 font-semibold uppercase tracking-wider">Our 15+ Brands</span>
+                </div>
+                <!-- 2-column grid for brands on mobile -->
+                <div class="grid grid-cols-2 gap-x-3 gap-y-1 pl-1">
+                                        <a href="../brand/gelato-vinto.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/gelatovinto_logo_250x@2x.avif" alt="Gelato Vinto" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Gelato Vinto</span>
+                    </a>
+                                        <a href="../brand/moti-mahal.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/moti-logo-resized.png" alt="Moti Mahal" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Moti Mahal</span>
+                    </a>
+                                        <a href="../brand/old-delhi.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/old-delhi.png" alt="Old Delhi" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Old Delhi</span>
+                    </a>
+                                        <a href="../brand/saanwara.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/saanwara.jpg" alt="Saanwara" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Saanwara</span>
+                    </a>
+                                        <a href="../brand/chicago-pizza.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/chicago-pizza.png" alt="Chicago Pizza" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Chicago Pizza</span>
+                    </a>
+                                        <a href="../brand/fat-tiger.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/fat-tiger.png" alt="Fat Tiger" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Fat Tiger</span>
+                    </a>
+                                        <a href="../brand/dimsum-box.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/dimsum-box.png" alt="Dimsum Box" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Dimsum Box</span>
+                    </a>
+                                        <a href="../brand/advik-kerala-express.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/advik.jpg" alt="Advik Kerala Express" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Advik Kerala Express</span>
+                    </a>
+                                        <a href="../brand/adhira-appa.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/adhira_appa.avif" alt="Adhira & Appa Coffee" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Adhira & Appa Coffee</span>
+                    </a>
+                                        <a href="../brand/tandoori-hut.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/tandori-hut.jpg" alt="Tandoori Hut" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Tandoori Hut</span>
+                    </a>
+                                        <a href="../brand/city-veda-pav-chai.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/city_vada_pav.jpg" alt="City Veda Pav & Chai" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">City Veda Pav & Chai</span>
+                    </a>
+                                        <a href="../brand/sub-91-india.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/sub91.png" alt="Sub 91 India" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Sub 91 India</span>
+                    </a>
+                                        <a href="../brand/juice-guys.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/juice-guys.png" alt="Juice Guys" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Juice Guys</span>
+                    </a>
+                                        <a href="../brand/indo-kulfi.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/indokulfi.jpg" alt="Indo Kulfi" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Indo Kulfi</span>
+                    </a>
+                                        <a href="../brand/belgian-xpress-waffle.html" class="flex items-center gap-2.5 py-1.5 transition-all duration-200">
+                        <!-- Constrained logo container with existing classes + inline failsafe -->
+                        <div class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden bg-gray-50" style="width: 28px; height: 28px; flex: 0 0 28px; padding: 2px;">
+                            <img src="../assets/images/brands/the belgian_Waffle.webp" alt="Belgian Xpress Waffle" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <!-- Brand name styled precisely -->
+                        <span class="font-accent text-[11px] font-medium text-navy truncate">Belgian Xpress Waffle</span>
+                    </a>
+                                    </div>
+                <div class="mt-3">
+                    <a href="../brands.html" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-gray-50 text-primary font-accent text-xs font-bold border border-gray-100">
+                        View All Brands <i class="fas fa-arrow-right text-[9px]"></i>
+                    </a>
+                </div>
+            </div>
+                                                <a href="../team.html" class="block px-3 py-3 rounded-xl font-accent text-sm font-bold tracking-wide text-navy hover:bg-primary/5 hover:text-primary transition-all duration-200">Leadership</a>
+                                                <a href="../articles.html" class="block px-3 py-3 rounded-xl font-accent text-sm font-bold tracking-wide text-navy hover:bg-primary/5 hover:text-primary transition-all duration-200">Blog</a>
+                                                <a href="../contact.html" class="block px-3 py-3 rounded-xl font-accent text-sm font-bold tracking-wide text-navy hover:bg-primary/5 hover:text-primary transition-all duration-200">Contact</a>
+                                    <div class="pt-3 border-t border-gray-100 mt-2">
+                <a href="../contact.html" class="block text-center px-6 py-3 bg-gradient-to-r from-primary to-primary-700 text-white font-accent text-sm font-bold rounded-xl shadow-lg shadow-primary/20">
+                    <i class="fas fa-phone-alt mr-2"></i> Contact Us
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Brand Hero -->
+<section class="inner-hero relative" style="background: linear-gradient(135deg, #0A1628 0%, #1B2A4A 40%, #E91E6399 100%);">
+    <div class="inner-hero-shapes"><div class="shape-1"></div><div class="shape-2"></div><div class="shape-3"></div></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <nav class="flex items-center gap-2 text-sm mb-6 font-accent">
+            <a href="../index.html" class="text-gold hover:text-gold-300 transition-colors">Home</a>
+            <i class="fas fa-chevron-right text-white/30 text-[10px]"></i>
+            <a href="../brands.html" class="text-gold hover:text-gold-300 transition-colors">Brands</a>
+            <i class="fas fa-chevron-right text-white/30 text-[10px]"></i>
+            <span class="text-white/50">Gelato Vinto</span>
+        </nav>
+        <div class="flex items-center gap-4 mb-4">
+                        <img src="../assets/images/brands/gelatovinto_logo_250x@2x.avif" alt="Gelato Vinto Logo" class="w-16 h-16 rounded-2xl object-contain shadow-xl bg-white/10 backdrop-blur-sm p-1">
+                        <div>
+                <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white">Gelato Vinto</h1>
+                <p class="font-accent text-sm text-white/50 tracking-wider uppercase mt-1">Italy's Finest — India's Favourite Gelato</p>
+            </div>
+        </div>
+        <!-- Quick Stats -->
+        <div class="flex flex-wrap gap-4 mt-6">
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl px-4 py-2.5 border border-white/10">
+                <span class="font-accent text-xl font-bold text-white block leading-none">48+</span>
+                <span class="text-white/50 text-[10px] font-accent uppercase tracking-wider">Flavours</span>
+            </div>
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl px-4 py-2.5 border border-white/10">
+                <span class="font-accent text-xl font-bold text-white block leading-none">15+</span>
+                <span class="text-white/50 text-[10px] font-accent uppercase tracking-wider">Outlets</span>
+            </div>
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl px-4 py-2.5 border border-white/10">
+                <span class="font-accent text-xl font-bold text-white block leading-none">Since 2005</span>
+                <span class="text-white/50 text-[10px] font-accent uppercase tracking-wider">Est.</span>
+            </div>
+                        <div class="bg-white/10 backdrop-blur-md rounded-xl px-4 py-2.5 border border-white/10">
+                <span class="font-accent text-xl font-bold text-white block leading-none">4.8★</span>
+                <span class="text-white/50 text-[10px] font-accent uppercase tracking-wider">Rating</span>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- Brand Story -->
+<section class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <div class="gsap-reveal-left">
+                <div class="rounded-2xl overflow-hidden shadow-2xl relative group">
+                    <img src="../assets/images/brands/gelato_vinto_logo.jpeg" alt="Gelato Vinto" class="w-full h-[400px] lg:h-[480px] object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6 flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-xl flex items-center justify-center text-white shadow-xl" style="background: #E91E63;"><i class="fas fa-ice-cream text-lg"></i></div>
+                        <div class="bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full font-accent text-xs font-bold text-navy tracking-wider">Italy's Finest — India's Favourite Gelato</div>
+                    </div>
+                </div>
+            </div>
+            <div class="gsap-reveal-right">
+                <div class="section-label font-accent text-xs font-semibold tracking-[4px] uppercase mb-3" style="color: #E91E63;">Our Story</div>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-navy leading-tight mb-6">About <span style="color: #E91E63;">Gelato Vinto</span></h2>
+                <p class="text-gray-500 leading-relaxed mb-4 text-[15px]">Gelato Vinto, promoted by Mr. Vijay Arora and backed by leading Delhi-based entrepreneur Mr. Arjun Sharma, is one of India's pioneering premium Italian gelato brands. Incorporated in May 2005 as Shivram Foods Private Limited, the company manufactures and retails frozen desserts with 100% vegetarian, low-fat recipes across 15+ owned and franchisee outlets nationwide.</p>
+                <p class="text-gray-500 leading-relaxed mb-6 text-[15px]">Gelato Vinto enjoys early mover advantage as one of the first players in India's high-end frozen desserts market. Mr. Vijay Arora personally attended a gelato course at the Gelato University in Italy, bringing authentic artisan techniques to the brand's manufacturing facility in New Delhi. The brand has earned accolades from industry legends — Lalit Nirula praised it for "redefining natural Italian ice cream culture in India." With outlets in Select City Mall, Ambience Mall Gurgaon, Mall of India Noida, Pacific Mall, Phoenix Mall Mumbai, and Inorbit Mall Mumbai, Gelato Vinto has built a loyal following among discerning consumers.</p>
+                <div class="grid grid-cols-2 gap-3">
+                                        <div class="flex items-center gap-2"><span class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background: #E91E6315;"><i class="fas fa-check text-[8px]" style="color: #E91E63;"></i></span><span class="text-sm text-navy font-medium">Premium Italian Gelato</span></div>
+                                        <div class="flex items-center gap-2"><span class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background: #E91E6315;"><i class="fas fa-check text-[8px]" style="color: #E91E63;"></i></span><span class="text-sm text-navy font-medium">48+ Flavours (up to 500)</span></div>
+                                        <div class="flex items-center gap-2"><span class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background: #E91E6315;"><i class="fas fa-check text-[8px]" style="color: #E91E63;"></i></span><span class="text-sm text-navy font-medium">Sorbets — 0% Fat, Dairy-Free</span></div>
+                                        <div class="flex items-center gap-2"><span class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background: #E91E6315;"><i class="fas fa-check text-[8px]" style="color: #E91E63;"></i></span><span class="text-sm text-navy font-medium">Gelato Cold Stone</span></div>
+                                        <div class="flex items-center gap-2"><span class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background: #E91E6315;"><i class="fas fa-check text-[8px]" style="color: #E91E63;"></i></span><span class="text-sm text-navy font-medium">Gelato Cakes & Sundaes</span></div>
+                                        <div class="flex items-center gap-2"><span class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background: #E91E6315;"><i class="fas fa-check text-[8px]" style="color: #E91E63;"></i></span><span class="text-sm text-navy font-medium">100% Vegetarian</span></div>
+                                        <div class="flex items-center gap-2"><span class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background: #E91E6315;"><i class="fas fa-check text-[8px]" style="color: #E91E63;"></i></span><span class="text-sm text-navy font-medium">No Preservatives</span></div>
+                                        <div class="flex items-center gap-2"><span class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background: #E91E6315;"><i class="fas fa-check text-[8px]" style="color: #E91E63;"></i></span><span class="text-sm text-navy font-medium">Hotel & Catering Tie-ups</span></div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- USP Section -->
+<section class="py-16 lg:py-24 section-gradient-1">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14 gsap-reveal">
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-navy">What Makes Gelato Vinto Special</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 gsap-stagger">
+                        <div class="gsap-child bg-white rounded-2xl p-6 shadow-sm border border-gray-50 hover:shadow-xl hover:-translate-y-3 transition-all duration-500 group text-center">
+                <div class="w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-4 text-white text-lg shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-snowflake"></i></div>
+                <h5 class="font-heading text-base font-bold text-navy mb-2">Artisan Process</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">Slow-churned with less air for denser, creamier texture — more product, less air compared to ice cream.</p>
+            </div>
+                        <div class="gsap-child bg-white rounded-2xl p-6 shadow-sm border border-gray-50 hover:shadow-xl hover:-translate-y-3 transition-all duration-500 group text-center">
+                <div class="w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-4 text-white text-lg shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-leaf"></i></div>
+                <h5 class="font-heading text-base font-bold text-navy mb-2">100% Natural</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">No preservatives, no artificial additives. Fresh fruits and natural products in every batch.</p>
+            </div>
+                        <div class="gsap-child bg-white rounded-2xl p-6 shadow-sm border border-gray-50 hover:shadow-xl hover:-translate-y-3 transition-all duration-500 group text-center">
+                <div class="w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-4 text-white text-lg shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-thermometer-half"></i></div>
+                <h5 class="font-heading text-base font-bold text-navy mb-2">Perfect Temperature</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">Served at -14°C (warmer than ice cream's -18°C), so true flavours shine without stinging the tongue.</p>
+            </div>
+                        <div class="gsap-child bg-white rounded-2xl p-6 shadow-sm border border-gray-50 hover:shadow-xl hover:-translate-y-3 transition-all duration-500 group text-center">
+                <div class="w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-4 text-white text-lg shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-heart"></i></div>
+                <h5 class="font-heading text-base font-bold text-navy mb-2">Only 3-4% Fat</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">Authentic gelato contains just 3-4% fat vs ice cream's 10%+, making it a genuinely lighter indulgence.</p>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- Menu Categories -->
+<section class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14 gsap-reveal">
+            <div class="section-label font-accent text-xs font-semibold tracking-[4px] uppercase mb-3" style="color: #E91E63;">Menu</div>
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-navy">What We <span style="color: #E91E63;">Serve</span></h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 gsap-stagger">
+                        <div class="gsap-child bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 border border-gray-100 hover:shadow-lg hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-white mb-4 shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-ice-cream"></i></div>
+                <h5 class="font-heading text-lg font-bold text-navy mb-2">Classic Gelato</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">Over 48 flavours — rich, smooth Italian gelato slow-churned for dense, creamy perfection.</p>
+            </div>
+                        <div class="gsap-child bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 border border-gray-100 hover:shadow-lg hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-white mb-4 shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-lemon"></i></div>
+                <h5 class="font-heading text-lg font-bold text-navy mb-2">Fruit Sorbets</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">100% dairy-free, 0% fat — made purely from fresh fruits and water, ideal for lactose-intolerant guests.</p>
+            </div>
+                        <div class="gsap-child bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 border border-gray-100 hover:shadow-lg hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-white mb-4 shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-mortar-pestle"></i></div>
+                <h5 class="font-heading text-lg font-bold text-navy mb-2">Gelato Cold Stone</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">Gelato combined with nuts, chocolates, fresh fruits, sauces, cakes, candies mixed on a frozen granite stone.</p>
+            </div>
+                        <div class="gsap-child bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 border border-gray-100 hover:shadow-lg hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-white mb-4 shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-cake-candles"></i></div>
+                <h5 class="font-heading text-lg font-bold text-navy mb-2">Gelato Cakes</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">Niche, customized gelato cakes crafted to order for special occasions and celebrations.</p>
+            </div>
+                        <div class="gsap-child bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 border border-gray-100 hover:shadow-lg hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-white mb-4 shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-glass-whiskey"></i></div>
+                <h5 class="font-heading text-lg font-bold text-navy mb-2">Sundaes & Slush</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">Indulgent sundae combinations and refreshing gelato slush for every palate.</p>
+            </div>
+                        <div class="gsap-child bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 border border-gray-100 hover:shadow-lg hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-white mb-4 shadow-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-leaf"></i></div>
+                <h5 class="font-heading text-lg font-bold text-navy mb-2">Vegan & Sugar-Free</h5>
+                <p class="text-gray-400 text-sm leading-relaxed">Specially curated range for health-conscious and vegan customers without compromising on taste.</p>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- Highlights -->
+<section class="py-16 lg:py-20 section-gradient-4 relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full blur-[120px]" style="background: #E91E6310;"></div>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-12 gsap-reveal">
+            <h2 class="font-heading text-3xl font-bold text-white">The <span class="text-gradient-gold">Gelato Vinto</span> Experience</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 gsap-stagger">
+                        <div class="gsap-child glass-card-dark rounded-2xl p-6 text-center hover:bg-white/10 hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-4 text-white text-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-star"></i></div>
+                <p class="text-white/70 text-sm font-medium leading-relaxed">Made fresh daily with no preservatives</p>
+            </div>
+                        <div class="gsap-child glass-card-dark rounded-2xl p-6 text-center hover:bg-white/10 hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-4 text-white text-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-gem"></i></div>
+                <p class="text-white/70 text-sm font-medium leading-relaxed">Only 3-4% fat vs ice cream's 10%+</p>
+            </div>
+                        <div class="gsap-child glass-card-dark rounded-2xl p-6 text-center hover:bg-white/10 hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-4 text-white text-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-fire"></i></div>
+                <p class="text-white/70 text-sm font-medium leading-relaxed">Founder trained at Gelato University, Italy</p>
+            </div>
+                        <div class="gsap-child glass-card-dark rounded-2xl p-6 text-center hover:bg-white/10 hover:-translate-y-2 transition-all duration-500 group">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-4 text-white text-lg group-hover:scale-110 transition-all feature-icon" style="background: #E91E63;"><i class="fas fa-trophy"></i></div>
+                <p class="text-white/70 text-sm font-medium leading-relaxed">Tie-ups with Hyatt Regency, The Qutab & more</p>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- Gelato vs Ice Cream Comparison -->
+<section class="py-16 lg:py-24 relative" style="background-color: #fafbfc;">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-12 md:mb-16 gsap-reveal">
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold mb-4" style="color: #00A0B0;">Gelato Over an Ice Cream</h2>
+            <div class="w-16 h-1 mx-auto rounded-full" style="background-color: #00A0B0;"></div>
+        </div>
+        
+        <style>
+            @media (max-width: 768px) {
+                .comp-table-inner { min-width: 100% !important; padding: 0 !important; }
+                .comp-headers { display: none !important; }
+                .comp-row { flex-direction: column !important; padding: 1.5rem 1rem !important; border-top: none !important; border-bottom: 1px solid #e2e8f0; background: #fff; margin-bottom: 1rem; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); }
+                .comp-feature { width: 100% !important; text-align: center !important; font-size: 1.1rem !important; margin-bottom: 1rem !important; padding: 0 !important; }
+                .comp-val-1, .comp-val-2 { width: 100% !important; text-align: center !important; padding: 0.5rem 0 !important; }
+                .comp-val-1::before { content: "Gelato: "; color: #94a3b8; font-weight: 500; font-size: 0.9rem; margin-right: 0.25rem; }
+                .comp-val-2::before { content: "Ice Cream: "; color: #94a3b8; font-weight: 500; font-size: 0.9rem; margin-right: 0.25rem; }
+                .comp-table-wrapper { padding: 0 !important; background: transparent !important; box-shadow: none !important; }
+            }
+        </style>
+
+        <div class="comp-table-wrapper" style="background: #ffffff; border-radius: 20px; box-shadow: 0 25px 50px rgba(0,0,0,0.04); padding: 2rem 1rem;">
+            <div class="comp-table-inner" style="min-width: 700px; padding: 0 1rem;">
+                
+                <!-- Headers -->
+                <div class="comp-headers" style="display: flex; align-items: center; margin-bottom: 1.5rem;">
+                    <!-- Spacer/Feature indicator -->
+                    <div style="flex: 1; padding: 0 1rem;">
+                        <span style="color: #94a3b8; font-weight: bold; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.1em; font-family: 'Inter', sans-serif;">Key Attributes</span>
+                    </div>
+                    <!-- Gelato Header -->
+                    <div style="flex: 1; text-align: center; padding: 0 1rem;">
+                        <div style="background-color: #00B4C4; color: white; padding: 1rem 1rem; border-radius: 14px; font-weight: bold; font-size: 1.25rem; font-family: 'Inter', sans-serif; box-shadow: 0 12px 24px rgba(0,180,196,0.3); transform: translateY(-5px);">
+                            Gelato                        </div>
+                    </div>
+                    <!-- Ice Cream Header -->
+                    <div style="flex: 1; text-align: center; padding: 0 1rem;">
+                        <div style="background-color: #A5C33A; color: white; padding: 1rem 1rem; border-radius: 14px; font-weight: bold; font-size: 1.25rem; font-family: 'Inter', sans-serif; box-shadow: 0 12px 24px rgba(165,195,58,0.3); transform: translateY(-5px);">
+                            Ice Cream                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison Rows -->
+                                <div class="comp-row" style="display: flex; align-items: center; padding: 1.25rem 0; border-top: 1px solid #f1f5f9; transition: background-color 0.3s;" onmouseover="if(window.innerWidth > 768) this.style.backgroundColor='#f8fafc'" onmouseout="if(window.innerWidth > 768) this.style.backgroundColor='transparent'">
+                    
+                    <div class="comp-feature" style="flex: 1; padding: 0 1rem; color: #1e293b; font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; font-family: 'Inter', sans-serif;">
+                        Freshness                    </div>
+                    
+                    <div class="comp-val-1" style="flex: 1; padding: 0 1rem; text-align: center; color: #00A0B0; font-weight: bold; font-size: 1rem; font-family: 'Inter', sans-serif;">
+                        Made fresh daily                    </div>
+                    
+                    <div class="comp-val-2" style="flex: 1; padding: 0 1rem; text-align: center; color: #64748b; font-size: 0.95rem; font-family: 'Inter', sans-serif;">
+                        Made in large batches to be stored for months                    </div>
+                    
+                </div>
+                                <div class="comp-row" style="display: flex; align-items: center; padding: 1.25rem 0; border-top: 1px solid #f1f5f9; transition: background-color 0.3s;" onmouseover="if(window.innerWidth > 768) this.style.backgroundColor='#f8fafc'" onmouseout="if(window.innerWidth > 768) this.style.backgroundColor='transparent'">
+                    
+                    <div class="comp-feature" style="flex: 1; padding: 0 1rem; color: #1e293b; font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; font-family: 'Inter', sans-serif;">
+                        Preservatives                    </div>
+                    
+                    <div class="comp-val-1" style="flex: 1; padding: 0 1rem; text-align: center; color: #00A0B0; font-weight: bold; font-size: 1rem; font-family: 'Inter', sans-serif;">
+                        No preservatives                    </div>
+                    
+                    <div class="comp-val-2" style="flex: 1; padding: 0 1rem; text-align: center; color: #64748b; font-size: 0.95rem; font-family: 'Inter', sans-serif;">
+                        Additional preservatives and additives                    </div>
+                    
+                </div>
+                                <div class="comp-row" style="display: flex; align-items: center; padding: 1.25rem 0; border-top: 1px solid #f1f5f9; transition: background-color 0.3s;" onmouseover="if(window.innerWidth > 768) this.style.backgroundColor='#f8fafc'" onmouseout="if(window.innerWidth > 768) this.style.backgroundColor='transparent'">
+                    
+                    <div class="comp-feature" style="flex: 1; padding: 0 1rem; color: #1e293b; font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; font-family: 'Inter', sans-serif;">
+                        Ingredients                    </div>
+                    
+                    <div class="comp-val-1" style="flex: 1; padding: 0 1rem; text-align: center; color: #00A0B0; font-weight: bold; font-size: 1rem; font-family: 'Inter', sans-serif;">
+                        Fresh fruit & natural products                    </div>
+                    
+                    <div class="comp-val-2" style="flex: 1; padding: 0 1rem; text-align: center; color: #64748b; font-size: 0.95rem; font-family: 'Inter', sans-serif;">
+                        Powdered fruits and artificial ingredients                    </div>
+                    
+                </div>
+                                <div class="comp-row" style="display: flex; align-items: center; padding: 1.25rem 0; border-top: 1px solid #f1f5f9; transition: background-color 0.3s;" onmouseover="if(window.innerWidth > 768) this.style.backgroundColor='#f8fafc'" onmouseout="if(window.innerWidth > 768) this.style.backgroundColor='transparent'">
+                    
+                    <div class="comp-feature" style="flex: 1; padding: 0 1rem; color: #1e293b; font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; font-family: 'Inter', sans-serif;">
+                        Texture                    </div>
+                    
+                    <div class="comp-val-1" style="flex: 1; padding: 0 1rem; text-align: center; color: #00A0B0; font-weight: bold; font-size: 1rem; font-family: 'Inter', sans-serif;">
+                        Smooth and rich texture                    </div>
+                    
+                    <div class="comp-val-2" style="flex: 1; padding: 0 1rem; text-align: center; color: #64748b; font-size: 0.95rem; font-family: 'Inter', sans-serif;">
+                        True flavor can't be tasted due to high fat content                    </div>
+                    
+                </div>
+                                <div class="comp-row" style="display: flex; align-items: center; padding: 1.25rem 0; border-top: 1px solid #f1f5f9; transition: background-color 0.3s;" onmouseover="if(window.innerWidth > 768) this.style.backgroundColor='#f8fafc'" onmouseout="if(window.innerWidth > 768) this.style.backgroundColor='transparent'">
+                    
+                    <div class="comp-feature" style="flex: 1; padding: 0 1rem; color: #1e293b; font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; font-family: 'Inter', sans-serif;">
+                        Fat content                    </div>
+                    
+                    <div class="comp-val-1" style="flex: 1; padding: 0 1rem; text-align: center; color: #00A0B0; font-weight: bold; font-size: 1rem; font-family: 'Inter', sans-serif;">
+                        Only 3-4% fat                    </div>
+                    
+                    <div class="comp-val-2" style="flex: 1; padding: 0 1rem; text-align: center; color: #64748b; font-size: 0.95rem; font-family: 'Inter', sans-serif;">
+                        More than 10% fat                    </div>
+                    
+                </div>
+                                <div class="comp-row" style="display: flex; align-items: center; padding: 1.25rem 0; border-top: 1px solid #f1f5f9; transition: background-color 0.3s;" onmouseover="if(window.innerWidth > 768) this.style.backgroundColor='#f8fafc'" onmouseout="if(window.innerWidth > 768) this.style.backgroundColor='transparent'">
+                    
+                    <div class="comp-feature" style="flex: 1; padding: 0 1rem; color: #1e293b; font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; font-family: 'Inter', sans-serif;">
+                        Flavor                    </div>
+                    
+                    <div class="comp-val-1" style="flex: 1; padding: 0 1rem; text-align: center; color: #00A0B0; font-weight: bold; font-size: 1rem; font-family: 'Inter', sans-serif;">
+                        More than 150 flavors                    </div>
+                    
+                    <div class="comp-val-2" style="flex: 1; padding: 0 1rem; text-align: center; color: #64748b; font-size: 0.95rem; font-family: 'Inter', sans-serif;">
+                        Limited flavors                    </div>
+                    
+                </div>
+                                <div class="comp-row" style="display: flex; align-items: center; padding: 1.25rem 0; border-top: 1px solid #f1f5f9; transition: background-color 0.3s;" onmouseover="if(window.innerWidth > 768) this.style.backgroundColor='#f8fafc'" onmouseout="if(window.innerWidth > 768) this.style.backgroundColor='transparent'">
+                    
+                    <div class="comp-feature" style="flex: 1; padding: 0 1rem; color: #1e293b; font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; font-family: 'Inter', sans-serif;">
+                        Temperature                    </div>
+                    
+                    <div class="comp-val-1" style="flex: 1; padding: 0 1rem; text-align: center; color: #00A0B0; font-weight: bold; font-size: 1rem; font-family: 'Inter', sans-serif;">
+                        Served at a higher temperature (-14°C)                    </div>
+                    
+                    <div class="comp-val-2" style="flex: 1; padding: 0 1rem; text-align: center; color: #64748b; font-size: 0.95rem; font-family: 'Inter', sans-serif;">
+                        Served at a lower temperature stinging the tongue (-18°C)                    </div>
+                    
+                </div>
+                                <div class="comp-row" style="display: flex; align-items: center; padding: 1.25rem 0; border-top: 1px solid #f1f5f9; transition: background-color 0.3s;" onmouseover="if(window.innerWidth > 768) this.style.backgroundColor='#f8fafc'" onmouseout="if(window.innerWidth > 768) this.style.backgroundColor='transparent'">
+                    
+                    <div class="comp-feature" style="flex: 1; padding: 0 1rem; color: #1e293b; font-weight: 900; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; font-family: 'Inter', sans-serif;">
+                        Over run                    </div>
+                    
+                    <div class="comp-val-1" style="flex: 1; padding: 0 1rem; text-align: center; color: #00A0B0; font-weight: bold; font-size: 1rem; font-family: 'Inter', sans-serif;">
+                        More product and less air                    </div>
+                    
+                    <div class="comp-val-2" style="flex: 1; padding: 0 1rem; text-align: center; color: #64748b; font-size: 0.95rem; font-family: 'Inter', sans-serif;">
+                        More air and lesser product                    </div>
+                    
+                </div>
+                            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-20 lg:py-28 relative overflow-hidden" style="background-color: #0b1120;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-16 gsap-reveal">
+            <span class="font-accent text-xs font-bold tracking-[6px] uppercase mb-4 block" style="color: #d4af37;">Endorsements</span>
+            <h2 class="font-heading text-4xl lg:text-5xl font-black text-white">What People <span style="color: #d4af37;">Say</span></h2>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-min">
+                        <div class="relative rounded-3xl p-8 shadow-2xl overflow-hidden hover:-translate-y-2 transition-transform duration-300" style="background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid rgba(255,255,255,0.05);">
+                <i class="fas fa-quote-right absolute -top-4 -right-2 text-8xl" style="color: rgba(255,255,255,0.03);"></i>
+                <div class="relative z-10 flex flex-col h-full justify-between gap-6">
+                    <p class="font-heading text-lg text-white leading-relaxed tracking-wide">"Has redefined natural Italian ice cream culture in India"</p>
+                    
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg border" style="background: rgba(255,255,255,0.1); color: #d4af37; border-color: rgba(255,255,255,0.1);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <div class="font-accent font-bold text-sm tracking-wide text-white">Lalit Nirula</div>
+                                                        <div class="font-accent text-xs uppercase" style="color: #94a3b8; margin-top: 2px;">Nirulas</div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="relative rounded-3xl p-8 shadow-2xl overflow-hidden hover:-translate-y-2 transition-transform duration-300" style="background: linear-gradient(135deg, #312e81, #1e1b4b); border: 1px solid rgba(255,255,255,0.05);">
+                <i class="fas fa-quote-right absolute -top-4 -right-2 text-8xl" style="color: rgba(255,255,255,0.03);"></i>
+                <div class="relative z-10 flex flex-col h-full justify-between gap-6">
+                    <p class="font-heading text-lg text-white leading-relaxed tracking-wide">"Superb quality & very consistent"</p>
+                    
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg border" style="background: rgba(255,255,255,0.1); color: #d4af37; border-color: rgba(255,255,255,0.1);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <div class="font-accent font-bold text-sm tracking-wide text-white">Priyanka & Robert Vadra</div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="relative rounded-3xl p-8 shadow-2xl overflow-hidden hover:-translate-y-2 transition-transform duration-300" style="background: linear-gradient(135deg, #1f2937, #111827); border: 1px solid rgba(255,255,255,0.05);">
+                <i class="fas fa-quote-right absolute -top-4 -right-2 text-8xl" style="color: rgba(255,255,255,0.03);"></i>
+                <div class="relative z-10 flex flex-col h-full justify-between gap-6">
+                    <p class="font-heading text-lg text-white leading-relaxed tracking-wide">"Arora can take a well deserved bow"</p>
+                    
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg border" style="background: rgba(255,255,255,0.1); color: #d4af37; border-color: rgba(255,255,255,0.1);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <div class="font-accent font-bold text-sm tracking-wide text-white">Sabina Seghal Saikia</div>
+                                                        <div class="font-accent text-xs uppercase" style="color: #94a3b8; margin-top: 2px;">Food Critic</div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="relative rounded-3xl p-8 shadow-2xl overflow-hidden hover:-translate-y-2 transition-transform duration-300" style="background: linear-gradient(135deg, #4c1d95, #2e1065); border: 1px solid rgba(255,255,255,0.05);">
+                <i class="fas fa-quote-right absolute -top-4 -right-2 text-8xl" style="color: rgba(255,255,255,0.03);"></i>
+                <div class="relative z-10 flex flex-col h-full justify-between gap-6">
+                    <p class="font-heading text-lg text-white leading-relaxed tracking-wide">"Made professionally, fresh daily"</p>
+                    
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg border" style="background: rgba(255,255,255,0.1); color: #d4af37; border-color: rgba(255,255,255,0.1);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <div class="font-accent font-bold text-sm tracking-wide text-white">Marut Sikka</div>
+                                                        <div class="font-accent text-xs uppercase" style="color: #94a3b8; margin-top: 2px;">Food Consultant</div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="relative rounded-3xl p-8 shadow-2xl overflow-hidden hover:-translate-y-2 transition-transform duration-300" style="background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid rgba(255,255,255,0.05);">
+                <i class="fas fa-quote-right absolute -top-4 -right-2 text-8xl" style="color: rgba(255,255,255,0.03);"></i>
+                <div class="relative z-10 flex flex-col h-full justify-between gap-6">
+                    <p class="font-heading text-lg text-white leading-relaxed tracking-wide">"All the chocolate flavors are to die for!"</p>
+                    
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg border" style="background: rgba(255,255,255,0.1); color: #d4af37; border-color: rgba(255,255,255,0.1);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <div class="font-accent font-bold text-sm tracking-wide text-white">Sandeep Gupta</div>
+                                                        <div class="font-accent text-xs uppercase" style="color: #94a3b8; margin-top: 2px;">Hyatt Regency</div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="relative rounded-3xl p-8 shadow-2xl overflow-hidden hover:-translate-y-2 transition-transform duration-300" style="background: linear-gradient(135deg, #312e81, #1e1b4b); border: 1px solid rgba(255,255,255,0.05);">
+                <i class="fas fa-quote-right absolute -top-4 -right-2 text-8xl" style="color: rgba(255,255,255,0.03);"></i>
+                <div class="relative z-10 flex flex-col h-full justify-between gap-6">
+                    <p class="font-heading text-lg text-white leading-relaxed tracking-wide">"Very superior product"</p>
+                    
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg border" style="background: rgba(255,255,255,0.1); color: #d4af37; border-color: rgba(255,255,255,0.1);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <div class="font-accent font-bold text-sm tracking-wide text-white">Shatrujit Singh Tikka</div>
+                                                        <div class="font-accent text-xs uppercase" style="color: #94a3b8; margin-top: 2px;">Louis Vuitton</div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                        <div class="relative rounded-3xl p-8 shadow-2xl overflow-hidden hover:-translate-y-2 transition-transform duration-300" style="background: linear-gradient(135deg, #1f2937, #111827); border: 1px solid rgba(255,255,255,0.05);">
+                <i class="fas fa-quote-right absolute -top-4 -right-2 text-8xl" style="color: rgba(255,255,255,0.03);"></i>
+                <div class="relative z-10 flex flex-col h-full justify-between gap-6">
+                    <p class="font-heading text-lg text-white leading-relaxed tracking-wide">"It’s even better than what we get in Italy"</p>
+                    
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-lg border" style="background: rgba(255,255,255,0.1); color: #d4af37; border-color: rgba(255,255,255,0.1);">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <div class="font-accent font-bold text-sm tracking-wide text-white">Chiara & Daniele</div>
+                                                        <div class="font-accent text-xs uppercase" style="color: #94a3b8; margin-top: 2px;">Italian Embassy</div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- Outlets / Formats -->
+<section class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14 gsap-reveal">
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-navy">Store Formats</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+                        <div class="rounded-3xl overflow-hidden shadow-2xl group relative bg-gray-50">
+                <div class="h-64 overflow-hidden">
+                    <img src="../assets/images/brands/gelato/image16.png" alt="Outlet" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+                <div class="p-6 text-center absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent pt-12">
+                    <h3 class="font-heading text-2xl font-bold text-white">Outlet</h3>
+                </div>
+            </div>
+                        <div class="rounded-3xl overflow-hidden shadow-2xl group relative bg-gray-50">
+                <div class="h-64 overflow-hidden">
+                    <img src="../assets/images/brands/gelato/image17.png" alt="Kiosk" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+                <div class="p-6 text-center absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent pt-12">
+                    <h3 class="font-heading text-2xl font-bold text-white">Kiosk</h3>
+                </div>
+            </div>
+                        <div class="rounded-3xl overflow-hidden shadow-2xl group relative bg-gray-50">
+                <div class="h-64 overflow-hidden">
+                    <img src="../assets/images/brands/gelato/image18.png" alt="Flagship Outlet" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                </div>
+                <div class="p-6 text-center absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent pt-12">
+                    <h3 class="font-heading text-2xl font-bold text-white">Flagship Outlet</h3>
+                </div>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 relative overflow-hidden" style="background: linear-gradient(135deg, #E91E63, #0A1628);">
+    <div class="absolute top-0 right-0 w-80 h-80 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+    <div class="absolute bottom-0 left-0 w-60 h-60 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+    <div class="max-w-4xl mx-auto px-4 text-center relative z-10 gsap-reveal">
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mb-5">Visit Gelato Vinto Today</h2>
+        <p class="text-white/60 text-lg mb-8 max-w-xl mx-auto">Available at all Mahla Hospitality food court locations. Find the nearest store and experience the magic.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="../contact.html" class="magnetic-btn inline-flex items-center gap-3 px-8 py-4 bg-white text-navy font-accent font-bold text-sm rounded-full hover:shadow-xl transition-all duration-300"><i class="fas fa-map-marker-alt"></i> Find a Location</a>
+            <a href="../brands.html" class="magnetic-btn inline-flex items-center gap-3 px-8 py-4 border-2 border-white/30 text-white font-accent font-bold text-sm rounded-full hover:bg-white/10 transition-all duration-300"><i class="fas fa-utensils"></i> Other Brands</a>
+        </div>
+    </div>
+</section>
+
+<!-- ====== QUERY POPUP FORM ====== -->
+<div id="queryPopup" class="fixed inset-0 z-[2000] flex items-center justify-center p-4" style="opacity: 0; visibility: hidden; transition: all 0.5s ease;">
+    <div class="absolute inset-0 backdrop-blur-sm" id="popupOverlay" style="background: rgba(10,22,40,0.6);"></div>
+    <div class="relative bg-white rounded-3xl shadow-2xl max-w-md w-full overflow-hidden" id="popupCard" style="transform: scale(0.9); transition: transform 0.5s ease;">
+        <div class="h-2 bg-gradient-to-r from-primary via-gold to-primary animate-gradient-x" style="background-size: 200% 100%;"></div>
+        <button id="popupClose" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-gray-100 hover:bg-primary hover:text-white text-gray-400 flex items-center justify-center transition-all duration-300 z-10 text-xs" aria-label="Close Inquiry Popup"><i class="fas fa-times"></i></button>
+        <div class="p-6 sm:p-8">
+            <div class="text-center mb-5">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-primary to-gold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-primary/20"><i class="fas fa-concierge-bell text-white text-xl"></i></div>
+                <h3 class="font-heading text-xl font-bold text-navy">Quick Inquiry</h3>
+                <p class="text-gray-400 text-xs mt-1">Get a callback from our team within 30 minutes</p>
+            </div>
+            <form id="popupForm" class="space-y-3">
+                <input type="text" name="name" required placeholder="Your Full Name" aria-label="Full Name" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl font-body text-sm focus:border-primary focus:ring-2 focus:ring-primary/10 outline-none transition-all placeholder:text-gray-400">
+                <input type="tel" name="phone" required placeholder="Phone Number" aria-label="Phone Number" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl font-body text-sm focus:border-primary focus:ring-2 focus:ring-primary/10 outline-none transition-all placeholder:text-gray-400">
+                <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl font-body text-sm focus:border-primary focus:ring-2 focus:ring-primary/10 outline-none transition-all placeholder:text-gray-400">
+                <select name="interest" aria-label="Inquiry Reason" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl font-body text-sm text-gray-500 focus:border-primary outline-none transition-all">
+                    <option>Franchise Opportunity</option><option>Partnership Inquiry</option><option>General Question</option><option>Career Opportunity</option>
+                </select>
+                <textarea name="message" rows="2" placeholder="Your Message (optional)" aria-label="Your Message" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl font-body text-sm focus:border-primary focus:ring-2 focus:ring-primary/10 outline-none transition-all resize-none placeholder:text-gray-400"></textarea>
+                <button type="submit" class="w-full py-3.5 bg-gradient-to-r from-primary via-primary-600 to-gold text-white font-accent font-bold text-sm tracking-wide rounded-xl hover:shadow-lg hover:shadow-primary/30 transition-all duration-300 flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i> Submit Inquiry</button>
+            </form>
+            <p class="text-center text-gray-300 text-[10px] font-accent mt-3 tracking-wider uppercase">We respect your privacy. No spam.</p>
+        </div>
+    </div>
+</div>
+
+<!-- ====== COOKIE CONSENT ====== -->
+<div id="cookieConsent" class="fixed bottom-0 left-0 right-0 z-[1500] transition-all duration-700" style="transform: translateY(100%); opacity: 0;">
+    <div class="mx-3 sm:mx-6 mb-4 sm:mb-6">
+        <div class="max-w-5xl mx-auto bg-navy-950 rounded-2xl shadow-2xl shadow-black/20 border border-white/5 overflow-hidden">
+            <div class="h-1 bg-gradient-to-r from-primary via-gold to-royal animate-gradient-x" style="background-size: 200% 100%;"></div>
+            <div class="p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                <div class="flex items-start gap-4 flex-1">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold to-amber-500 flex items-center justify-center flex-shrink-0 text-white shadow-lg"><i class="fas fa-cookie-bite"></i></div>
+                    <div>
+                        <h6 class="font-accent font-bold text-white text-sm mb-1">We Value Your Privacy 🍪</h6>
+                        <p class="text-white/50 text-xs leading-relaxed">We use cookies and similar technologies to enhance your browsing experience, serve personalized content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. <a href="#" class="text-gold hover:text-gold-300 underline transition-colors">Privacy Policy</a></p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-shrink-0 w-full sm:w-auto">
+                    <button id="cookieDecline" class="flex-1 sm:flex-none px-5 py-2.5 border border-white/15 text-white/60 hover:text-white hover:border-white/30 font-accent text-xs font-semibold rounded-xl transition-all duration-300">Decline</button>
+                    <button id="cookieAccept" class="flex-1 sm:flex-none px-5 py-2.5 bg-gradient-to-r from-primary to-gold text-white font-accent text-xs font-bold rounded-xl hover:shadow-lg hover:shadow-primary/30 transition-all duration-300">Accept All</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ====== FOOTER ====== -->
+<footer class="relative overflow-hidden" style="background: linear-gradient(135deg, #0A1628 0%, #0F1F36 30%, #1B2A4A 60%, #162D4D 100%);">
+    <div class="h-1.5 bg-gradient-to-r from-primary via-gold via-50% to-royal animate-gradient-x" style="background-size: 200% 100%;"></div>
+    <div class="absolute top-20 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[120px]"></div>
+    <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gold/5 rounded-full blur-[100px]"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-8 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
+            <div class="lg:col-span-1">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-primary via-primary-600 to-gold flex items-center justify-center shadow-lg shadow-primary/20"><span class="text-white font-heading font-bold text-xl">M</span></div>
+                    <div><span class="font-heading text-xl font-bold text-white">Mahla</span><span class="font-accent text-[10px] tracking-[3px] uppercase block text-gold">Hospitality</span></div>
+                </div>
+                <p class="text-white/50 text-sm leading-relaxed mb-6">One of India's largest and fastest growing QSR operators, delivering premium food court experiences across 10+ locations.</p>
+                <div class="flex gap-3">
+                                        <a href="#" class="w-10 h-10 rounded-lg flex items-center justify-center text-white/50 hover:text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" style="background: rgba(255,255,255,0.05);" onmouseover="this.style.background='#1877F2'" onmouseout="this.style.background='rgba(255,255,255,0.05)'" aria-label="Social Media Link"><i class="fab fa-facebook-f"></i></a>
+                                        <a href="#" class="w-10 h-10 rounded-lg flex items-center justify-center text-white/50 hover:text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" style="background: rgba(255,255,255,0.05);" onmouseover="this.style.background='#E4405F'" onmouseout="this.style.background='rgba(255,255,255,0.05)'" aria-label="Social Media Link"><i class="fab fa-instagram"></i></a>
+                                        <a href="#" class="w-10 h-10 rounded-lg flex items-center justify-center text-white/50 hover:text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" style="background: rgba(255,255,255,0.05);" onmouseover="this.style.background='#1DA1F2'" onmouseout="this.style.background='rgba(255,255,255,0.05)'" aria-label="Social Media Link"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" class="w-10 h-10 rounded-lg flex items-center justify-center text-white/50 hover:text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" style="background: rgba(255,255,255,0.05);" onmouseover="this.style.background='#0A66C2'" onmouseout="this.style.background='rgba(255,255,255,0.05)'" aria-label="Social Media Link"><i class="fab fa-linkedin-in"></i></a>
+                                        <a href="#" class="w-10 h-10 rounded-lg flex items-center justify-center text-white/50 hover:text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" style="background: rgba(255,255,255,0.05);" onmouseover="this.style.background='#FF0000'" onmouseout="this.style.background='rgba(255,255,255,0.05)'" aria-label="Social Media Link"><i class="fab fa-youtube"></i></a>
+                                    </div>
+            </div>
+
+            <div>
+                <h5 class="font-accent font-semibold text-white text-sm tracking-wider uppercase mb-6 relative pb-3">Quick Links<span class="absolute bottom-0 left-0 w-8 h-0.5 bg-gradient-to-r from-gold to-transparent rounded-full"></span></h5>
+                <ul class="space-y-3">
+                                        <li><a href="../index.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gold/0 group-hover:bg-gold transition-all"></span>Home</a></li>
+                                        <li><a href="../about.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gold/0 group-hover:bg-gold transition-all"></span>About Us</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gold/0 group-hover:bg-gold transition-all"></span>Our Brands</a></li>
+                                        <li><a href="../team.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gold/0 group-hover:bg-gold transition-all"></span>Leadership</a></li>
+                                        <li><a href="../articles.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gold/0 group-hover:bg-gold transition-all"></span>Blog</a></li>
+                                        <li><a href="../contact.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-gold/0 group-hover:bg-gold transition-all"></span>Contact Us</a></li>
+                                    </ul>
+            </div>
+
+            <div>
+                <h5 class="font-accent font-semibold text-white text-sm tracking-wider uppercase mb-6 relative pb-3">Our Brands<span class="absolute bottom-0 left-0 w-8 h-0.5 bg-gradient-to-r from-primary to-transparent rounded-full"></span></h5>
+                <ul class="space-y-3">
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Gelato Vinto</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Moti Mahal</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Old Delhi</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Chicago Pizza</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Fat Tiger</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Advik Kerala Express</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Tandoori Hut</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Juice Guys</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Indo Kulfi</a></li>
+                                        <li><a href="../brands.html" class="text-white/40 text-sm hover:text-gold hover:pl-2 transition-all duration-300 flex items-center gap-2 group"><span class="w-1.5 h-1.5 rounded-full bg-primary/0 group-hover:bg-primary transition-all"></span>Belgian Xpress Waffle</a></li>
+                                    </ul>
+            </div>
+
+            <div>
+                <h5 class="font-accent font-semibold text-white text-sm tracking-wider uppercase mb-6 relative pb-3">Contact Info<span class="absolute bottom-0 left-0 w-8 h-0.5 bg-gradient-to-r from-emerald to-transparent rounded-full"></span></h5>
+                <div class="space-y-4">
+                    <div class="flex gap-3 items-start"><div class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-primary flex-shrink-0 text-xs"><i class="fas fa-map-marker-alt"></i></div><p class="text-white/40 text-sm leading-relaxed">SCO 5-6, Old Kalka Highway, Gazipur, Zirakpur, Punjab</p></div>
+                    <div class="flex gap-3 items-start"><div class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-gold flex-shrink-0 text-xs"><i class="fas fa-phone-alt"></i></div><div class="text-white/40 text-sm"><a href="tel:+917087977737" class="hover:text-gold transition-colors block">+91 70879 77737</a><a href="tel:+917087977738" class="hover:text-gold transition-colors block">+91 70879 77738</a></div></div>
+                    <div class="flex gap-3 items-start"><div class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-emerald flex-shrink-0 text-xs"><i class="fas fa-envelope"></i></div><a href="mailto:info@mahlahospitality.com" class="text-white/40 text-sm hover:text-gold transition-colors">info@mahlahospitality.com</a></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-white/10 mt-16 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-white/30 text-xs">&copy; 2026 Mahla Hospitality Private Limited. All Rights Reserved.</p>
+            <div class="flex gap-6 text-xs text-white/30">
+                <a href="#" class="hover:text-gold transition-colors">Privacy</a>
+                <a href="#" class="hover:text-gold transition-colors">Terms</a>
+                <a href="#" class="hover:text-gold transition-colors">Sitemap</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ====== WHATSAPP ====== -->
+<div id="whatsappFloat" class="fixed bottom-6 left-6 z-[999]">
+    <button id="waToggle" class="w-14 h-14 rounded-full bg-[#25D366] text-white shadow-lg shadow-[#25D366]/30 flex items-center justify-center text-2xl hover:scale-110 transition-all duration-300 relative wa-pulse">
+        <i class="fab fa-whatsapp"></i>
+        <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full text-[9px] flex items-center justify-center font-bold animate-pulse">2</span>
+    </button>
+    <div id="waNumbers" class="absolute bottom-16 left-0 space-y-2" style="opacity: 0; visibility: hidden; transform: translateY(10px); transition: all 0.4s ease;">
+        <a href="https://wa.me/917087977737" target="_blank" class="flex items-center gap-3 bg-white rounded-full pl-3 pr-5 py-2.5 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-0.5 group whitespace-nowrap">
+            <div class="w-9 h-9 rounded-full bg-[#25D366] flex items-center justify-center text-white text-sm"><i class="fab fa-whatsapp"></i></div>
+            <div><p class="text-[10px] text-gray-400 font-accent font-medium uppercase tracking-wider leading-none">Line 1</p><p class="text-sm font-semibold text-navy group-hover:text-[#25D366] transition-colors">70879 77737</p></div>
+        </a>
+        <a href="https://wa.me/917087977738" target="_blank" class="flex items-center gap-3 bg-white rounded-full pl-3 pr-5 py-2.5 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-0.5 group whitespace-nowrap">
+            <div class="w-9 h-9 rounded-full bg-[#25D366] flex items-center justify-center text-white text-sm"><i class="fab fa-whatsapp"></i></div>
+            <div><p class="text-[10px] text-gray-400 font-accent font-medium uppercase tracking-wider leading-none">Line 2</p><p class="text-sm font-semibold text-navy group-hover:text-[#25D366] transition-colors">70879 77738</p></div>
+        </a>
+    </div>
+</div>
+
+<!-- ====== SCROLL TO TOP ====== -->
+<button id="scrollTopBtn" class="fixed bottom-6 right-6 z-[999] w-12 h-12 rounded-full bg-gradient-to-r from-primary to-gold text-white shadow-lg shadow-primary/30 flex items-center justify-center transition-all duration-500 hover:-translate-y-1 hover:shadow-xl" style="opacity: 0; visibility: hidden; transform: translateY(16px);" aria-label="Scroll to Top">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ====== BACKGROUND AUDIO ====== -->
+<div id="audioPlayer" class="fixed bottom-24 left-6 z-[998] opacity-0 translate-y-4 transition-all duration-700">
+    <button id="toggleAudio" class="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-xl flex flex-col items-center justify-center hover:bg-white/20 transition-all group overflow-hidden relative" aria-label="Toggle Background Music">
+        <i id="audioIcon" class="fas fa-volume-mute text-[10px] mb-1"></i>
+        <div class="flex gap-[2px] items-end h-3">
+            <span class="w-[2px] bg-gold animate-music-bar-1" aria-hidden="true"></span>
+            <span class="w-[2px] bg-gold animate-music-bar-2" aria-hidden="true"></span>
+            <span class="w-[2px] bg-gold animate-music-bar-3" aria-hidden="true"></span>
+        </div>
+    </button>
+</div>
+<audio id="bgAudio" loop preload="auto">
+    <source src="../audio/djovan-flute-of-the-infinite-sky-486758.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const bgAudio = document.getElementById('bgAudio');
+    const toggleBtn = document.getElementById('toggleAudio');
+    const audioIcon = document.getElementById('audioIcon');
+    const audioWrapper = document.getElementById('audioPlayer');
+
+    // 0-50 Second Loop Constraint & Persistence
+    bgAudio.addEventListener('timeupdate', function() {
+        if (this.currentTime >= 50) {
+            this.currentTime = 0;
+            this.play();
+        }
+        // Save state for seamless transitions
+        if (!bgAudio.paused) {
+            localStorage.setItem('audioTime', bgAudio.currentTime);
+        }
+    });
+
+    function updateUI() {
+        if (bgAudio.paused) {
+            audioIcon.classList.replace('fa-volume-up', 'fa-volume-mute');
+            audioWrapper.classList.remove('playing');
+        } else {
+            audioIcon.classList.replace('fa-volume-mute', 'fa-volume-up');
+            audioWrapper.classList.add('playing');
+        }
+    }
+
+    toggleBtn.addEventListener('click', function() {
+        if (bgAudio.paused) {
+            bgAudio.play().then(updateUI).catch(console.error);
+            localStorage.setItem('audioState', 'playing');
+        } else {
+            bgAudio.pause();
+            updateUI();
+            localStorage.setItem('audioState', 'paused');
+            localStorage.removeItem('audioTime');
+        }
+    });
+
+    // Handle initial state and browser restrictions
+    const savedState = localStorage.getItem('audioState');
+    const savedTime = localStorage.getItem('audioTime');
+    
+    if (savedTime) {
+        bgAudio.currentTime = parseFloat(savedTime);
+    }
+
+    // Auto-show after delay
+    setTimeout(() => {
+        audioWrapper.classList.remove('opacity-0', 'translate-y-4');
+    }, 2000);
+
+    // Try to play on first user interaction if it was playing before
+    const firstInteration = () => {
+        if (savedState === 'playing' || !savedState) {
+            bgAudio.play().then(updateUI).catch(() => {
+                updateUI();
+            });
+        }
+        document.removeEventListener('click', firstInteration);
+        document.removeEventListener('scroll', firstInteration);
+    };
+    document.addEventListener('click', firstInteration);
+    document.addEventListener('scroll', firstInteration);
+});
+</script>
+
+<script src="../assets/js/animations.js"></script>
+</body>
+</html>
